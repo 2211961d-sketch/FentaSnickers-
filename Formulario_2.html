@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de contacto</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #73cbf1;
+    }
+    .btn-volver:hover {
+      background-color: #0056b3;
+    }
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      background-color: #000;
+      overflow: hidden;
+      text-align: center;
+    }
+    li {
+      display: inline-block;
+    }
+    li a {
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    li a:hover {
+      background-color: #444;
+    }
+
+    .fondo-formulario {
+      background-color: #cfe2ff;
+      color: #00264d;
+      width: 400px;
+      margin: 80px auto;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    }
+    .fondo-formulario h2 {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+    .campo {
+      margin-bottom: 15px;
+    }
+    .campo label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    .campo input,
+    .campo textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #888;
+      border-radius: 5px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+    .campo textarea {
+      height: 100px;
+      resize: none;
+    }
+    .botones {
+      text-align: center;
+    }
+    .botones button {
+      background-color: #00264d;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin: 5px;
+    }
+    .botones button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+
+<body>
+  <ul>
+    <li><a href="trabajo_venta.html">Inicio</a></li>
+    <li><a href="#">Productos</a></li>
+    <li><a href="Formulario_2.html">Contáctanos</a></li>
+  </ul>
+
+  <div class="fondo-formulario">
+    <h2>Formulario de Contacto</h2>
+    <form>
+      <div class="campo">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+      </div>
+
+      <div class="campo">
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="campo">
+        <label for="motivo">Motivo por el que nos contactas:</label>
+        <textarea id="motivo" name="motivo" placeholder="Escribe tu mensaje aquí..."></textarea>
+      </div>
+
+      <div class="botones">
+        <button type="submit">Enviar</button>
+        <button type="reset">Borrar</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
+
